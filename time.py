@@ -1,1 +1,1 @@
-print("A stone dropped from", height, "m reaches the ground after", time_round, "s")
+print("A stone dropped from", height, "m hits the ground after", time_round, "s")
